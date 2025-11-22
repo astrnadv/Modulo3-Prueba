@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Conversor de Monedas</h1>
+
+        <div class="form">
+            <input id="montoCLP" type="number" placeholder="Ingrese monto en CLP">
+            
+            <select id="moneda">
+                <option value="">Seleccione moneda</option>
+                <option value="dolar">Dólar</option>
+                <option value="euro">Euro</option>
+            </select>
+
+            <button id="btnConvertir">Convertir</button>
+
+            <p id="resultado"></p>
+            <p id="error"></p>
+        </div>
+
+        <canvas id="grafico"></canvas>
+    </div>
+
+    <script src="./assets/js/scripts.js"></script>
+</body>
+</html>
